@@ -57,7 +57,6 @@ I teach computer science at **Minia University**. I work on artificial intellige
   <img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/json.svg" height="33" alt="JSON">
   <img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/react.svg" height="33" alt="React">
   <img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/nextjs.svg" height="33" alt="Next.js">
-  <img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/flutter.svg" height="33" alt="Flutter">
   <img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/fastapi.svg" height="33" alt="FastAPI">
   <img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/langgraph.svg" height="33" alt="LangGraph">
   <img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/tkinter.svg" height="33" alt="Tkinter">
