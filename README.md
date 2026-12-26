@@ -5,7 +5,6 @@
 
 <p>
   <a href="https://cs-eslamezzat.github.io"><img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/website.svg" height="33" alt="Website"></a>
-  <a href="https://github.com/cs-EslamEzzat/cs-EslamEzzat/blob/HEAD/Eslam_Ezzat_CV.pdf"><img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/cv.svg" height="33" alt="CV"></a>
   <a href="https://scholar.google.com/citations?user=RsoahLMAAAAJ"><img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/scholar.svg" height="33" alt="Google Scholar"></a>
   <a href="https://orcid.org/0009-0002-4288-3369"><img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/orcid.svg" height="33" alt="ORCID"></a>
   <a href="https://www.linkedin.com/in/cs-eslamezzat/"><img src="https://raw.githubusercontent.com/cs-EslamEzzat/cs-EslamEzzat/HEAD/assets/chips/linkedin.svg" height="33" alt="LinkedIn"></a>
